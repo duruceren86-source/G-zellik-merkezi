@@ -1,0 +1,572 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #FAF7F2;
+    color: #2C2420;
+    line-height: 1.5;
+}
+
+/* ========= HEADER ========= */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 5%;
+    background: rgba(250, 247, 242, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.logo {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+.logo-icon {
+    font-size: 1.3rem;
+    color: #B28B5E;
+}
+.logo h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #2C2420;
+}
+.logo-sub {
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+    color: #B28B5E;
+}
+
+.main-nav {
+    display: flex;
+    gap: 2rem;
+}
+.main-nav a {
+    text-decoration: none;
+    color: #4A3B32;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+.main-nav a:hover, .main-nav a.active {
+    color: #B28B5E;
+}
+.admin-link {
+    background: #2C2420;
+    color: #FAF7F2 !important;
+    padding: 5px 14px;
+    border-radius: 30px;
+}
+.admin-link:hover {
+    background: #B28B5E !important;
+    color: #2C2420 !important;
+}
+
+.mobile-menu-btn {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.mobile-menu {
+    display: none;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    z-index: 999;
+}
+.mobile-menu a {
+    padding: 1rem;
+    text-decoration: none;
+    color: #4A3B32;
+    border-bottom: 1px solid #E8E1D8;
+}
+.mobile-menu.show {
+    display: flex;
+}
+
+/* ========= HERO ========= */
+.hero-main {
+    height: 85vh;
+    min-height: 550px;
+    background: linear-gradient(135deg, #2C2420 0%, #1A1512 100%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 60px;
+}
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 30% 40%, rgba(178,139,94,0.1) 0%, transparent 70%);
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+.hero-subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 6px;
+    color: #B28B5E;
+    text-transform: uppercase;
+}
+.hero-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    font-weight: 400;
+    color: white;
+    margin: 1rem 0;
+    line-height: 1.2;
+}
+.hero-line {
+    width: 60px;
+    height: 1px;
+    background: #B28B5E;
+    margin: 1.5rem auto;
+}
+.hero-content p {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+}
+.hero-btn {
+    display: inline-block;
+    padding: 12px 32px;
+    background: transparent;
+    border: 1px solid #B28B5E;
+    color: #B28B5E;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+.hero-btn:hover {
+    background: #B28B5E;
+    color: #1A1512;
+}
+
+/* ========= PAGE HEADER ========= */
+.page-header {
+    background: linear-gradient(135deg, #2C2420 0%, #1A1512 100%);
+    padding: 8rem 2rem 4rem;
+    text-align: center;
+    margin-top: 60px;
+}
+.page-header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: white;
+}
+.page-header p {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+/* ========= KONTEYNER ========= */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+/* ========= ANA SAYFA FEATURES ========= */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+    margin: 4rem 0;
+}
+.feature-item {
+    text-align: center;
+}
+.feature-item i {
+    font-size: 2rem;
+    color: #B28B5E;
+}
+.feature-item h3 {
+    margin: 0.8rem 0 0.3rem;
+    font-size: 1rem;
+}
+.feature-item p {
+    font-size: 0.8rem;
+    color: #8B7A6B;
+}
+.about-short {
+    margin: 3rem 0 5rem;
+    text-align: center;
+}
+.about-short h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+.about-short p {
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+    color: #5A4A3A;
+    line-height: 1.6;
+}
+.secondary-btn {
+    display: inline-block;
+    padding: 10px 28px;
+    border: 1px solid #B28B5E;
+    color: #B28B5E;
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+.secondary-btn:hover {
+    background: #B28B5E;
+    color: white;
+}
+
+/* ========= HİZMETLER SAYFASI ========= */
+.category-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 2rem 0;
+    border-bottom: 1px solid #E8E1D8;
+    padding-bottom: 0.5rem;
+}
+.tab-btn {
+    background: transparent;
+    border: none;
+    padding: 0.7rem 1.3rem;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #8B7A6B;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.tab-btn:hover {
+    color: #B28B5E;
+}
+.tab-btn.active {
+    color: #B28B5E;
+    border-bottom: 2px solid #B28B5E;
+}
+.tab-content {
+    display: none;
+}
+.tab-content.active {
+    display: block;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+.service-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 16px;
+    border: 1px solid #F0EBE4;
+    transition: 0.3s;
+}
+.service-card:hover {
+    border-color: #B28B5E;
+    transform: translateY(-3px);
+}
+.service-card h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+.service-card .price {
+    font-size: 0.85rem;
+    color: #B28B5E;
+    font-weight: 500;
+    margin: 0.5rem 0;
+}
+.service-card .duration {
+    font-size: 0.7rem;
+    color: #8B7A6B;
+}
+
+/* ========= RANDEVU SAYFASI ========= */
+.appointment-wrapper {
+    margin: 2rem 0 4rem;
+}
+.day-card {
+    background: white;
+    border-radius: 16px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    border: 1px solid #F0EBE4;
+}
+.day-header {
+    background: #F4EFE8;
+    padding: 0.8rem 1.2rem;
+    font-weight: 600;
+}
+.hours-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 1.2rem;
+}
+.hour-btn {
+    padding: 8px 20px;
+    border-radius: 30px;
+    border: none;
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+.hour-btn.available {
+    background: #E8E0D5;
+    color: #2C2420;
+}
+.hour-btn.available:hover {
+    background: #B28B5E;
+    color: white;
+}
+.hour-btn.booked {
+    background: #D1C9C0;
+    color: #8B7A6B;
+    cursor: not-allowed;
+}
+.appointment-note {
+    background: #F4EFE8;
+    padding: 1rem;
+    border-radius: 12px;
+    margin-top: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.8rem;
+    color: #5A4A3A;
+}
+
+/* ========= İLETİŞİM SAYFASI ========= */
+.contact-wrapper {
+    margin: 2rem 0 4rem;
+}
+.contact-info-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+.contact-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #F0EBE4;
+}
+.contact-card i {
+    font-size: 2rem;
+    color: #B28B5E;
+    margin-bottom: 0.8rem;
+}
+.contact-card h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+.contact-card p {
+    font-size: 0.8rem;
+    color: #5A4A3A;
+}
+.working-hours {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 400px;
+    margin: 0 auto;
+    border: 1px solid #F0EBE4;
+}
+.working-hours h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+.working-hours ul {
+    list-style: none;
+}
+.working-hours li {
+    padding: 0.5rem 0;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #E8E1D8;
+}
+.working-hours span {
+    font-weight: 600;
+}
+
+/* ========= YÖNETİCİ PANELİ ========= */
+.admin-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+.login-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 24px;
+    text-align: center;
+    width: 300px;
+}
+.login-box i {
+    font-size: 2.5rem;
+    color: #B28B5E;
+}
+.login-box h3 {
+    margin: 0.8rem 0 1.5rem;
+}
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #E8E1D8;
+    border-radius: 30px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #B28B5E;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+.login-hint {
+    margin-top: 1rem;
+    font-size: 0.7rem;
+    color: #8B7A6B;
+}
+.admin-section {
+    background: white;
+    border-radius: 24px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+.admin-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+.admin-info {
+    font-size: 0.75rem;
+    color: #8B7A6B;
+    margin-bottom: 1rem;
+}
+.day-admin {
+    background: #FAF7F2;
+    padding: 0.8rem;
+    border-radius: 16px;
+    margin-bottom: 1rem;
+}
+.admin-hours {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+}
+.admin-hour-btn {
+    padding: 5px 12px;
+    border-radius: 30px;
+    border: none;
+    font-size: 0.7rem;
+    cursor: pointer;
+}
+.admin-hour-btn.available-admin {
+    background: #E8E0D5;
+    color: #2C2420;
+}
+.admin-hour-btn.booked-admin {
+    background: #2C2420;
+    color: white;
+}
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem;
+    border-bottom: 1px solid #E8E1D8;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.price-item span {
+    flex: 2;
+    font-size: 0.85rem;
+}
+.price-item input {
+    width: 120px;
+    padding: 6px 12px;
+    border: 1px solid #E8E1D8;
+    border-radius: 30px;
+}
+.admin-save-btn {
+    background: #B28B5E;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 30px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+/* ========= FOOTER ========= */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.7rem;
+    color: #8B7A6B;
+    border-top: 1px solid #E8E1D8;
+    margin-top: 2rem;
+}
+
+/* ========= MOBİL ========= */
+@media (max-width: 768px) {
+    .main-nav {
+        display: none;
+    }
+    .mobile-menu-btn {
+        display: block;
+    }
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    .category-tabs {
+        gap: 0.3rem;
+    }
+    .tab-btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.65rem;
+    }
+    .price-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}
